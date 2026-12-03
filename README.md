@@ -10,3 +10,5 @@
 - [8. feladatsor: A deriválás alkalmazásai](A1_8.pdf)
 - [9. feladatsor: A deriválás alkalmazásai II.](A1_9.pdf)
 - [10. feladatsor: Taylor-polinomok](A1_10.pdf)
+- [11. feladatsor: A határozatlan integrál](A1_11.pdf)
+- [12. feladatsor: Határozott integrál és alkalmazások](A1_12.pdf) ([megoldás](A1_12_mo.pdf))
